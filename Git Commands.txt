@@ -1,0 +1,24 @@
+Git Commands
+
+Create a repository , click on green code button to clone it 
+
+1. git clone = copy the link and paste it at the locaton of cmd where you want to create the folder 
+command = git clone {link}
+
+2. copy the project folder and paste it into the git newly created folder
+3. command = git branch (check the branch name )
+
+4. command = git checkout -b {branch name}    (It will automatically create a new branch and it will move to that new branch )
+
+3. check git status , whether the folder is copied into git folder or not . Red= Copied but not saved 
+   command = git status
+
+
+4.command = git add .   (to add the project into git )  /  command = git add {filename}    (to add the specific file of project)
+
+5.command= git status   (to chck if the file is added or not , it will show green if added )
+
+6.command= git commit -m"write something here"   (It is used to save the project into git)
+
+7.command= git push origin main (git push will push the code , git push origin main will push the specific main branch to the git , we can also
+                                 push specific branch )
